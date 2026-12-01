@@ -80,6 +80,7 @@ extern "C" size_t strlcat(char * __restrict dst, const char * __restrict src, si
 // because it's required to use std namespace
 // directly if you want to override math calls.
 #include <math.h>
+#include "qnx_math_compat.h"
 
 #if !defined(M_PI_F)
 #define M_PI_F          (float)M_PI
