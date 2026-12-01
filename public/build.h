@@ -92,6 +92,7 @@ Then you can use another oneliner to query all variables:
 #undef XASH_WASI
 #undef XASH_WASM
 #undef XASH_S390X
+#undef XASH_QNX
 
 //================================================================
 //
@@ -146,6 +147,8 @@ Then you can use another oneliner to query all variables:
 		#define XASH_EMSCRIPTEN 1
 	#elif defined __gnu_hurd__
 		#define XASH_HURD 1
+	#elif defined __QNX__
+		#define XASH_QNX 1
 	#else
 		#error
 	#endif
